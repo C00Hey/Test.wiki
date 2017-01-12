@@ -1,1 +1,1 @@
-Welcome to the Test wiki!
+へろーわーるど。テストやで～。
